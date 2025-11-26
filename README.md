@@ -2,6 +2,6 @@
 
 Note something.
 
-## List of Blog
+## List of Note
 
-- [How to use lsd](./CLI/how-to-use-lsd.md)
+- [How to use lsd](./1-Note/10-CLI/how-to-use-lsd.md)
